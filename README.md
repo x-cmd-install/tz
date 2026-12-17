@@ -23,6 +23,16 @@ Total: **2,030** lines of code across **29** files in the top 5 languages.
 | Markdown | 0 | 83 | 55 | 1 |
 | Text | 0 | 1,111 | 86 | 10 |
 
+## OpenSSF Scorecard
+
+Overall score: **2.8 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (3/10) — Found 2/6 approved changesets -- score normalized to 3
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/oz/tz>
@@ -46,12 +56,12 @@ Total: **2,030** lines of code across **29** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-21 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last720d | 2024-12-26 | 1 | 0 | 0 | 1 | 1 | 3 |
+| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-22 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last720d | 2024-12-27 | 1 | 0 | 0 | 1 | 1 | 3 |
 
 ## Release assets
 
@@ -106,4 +116,4 @@ Install metadata for tz lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:14:48Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:40:40Z._
