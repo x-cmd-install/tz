@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3453,
       "digest": null,
-      "download_count": 533,
+      "download_count": 534,
       "created_at": "2025-02-14T01:49:21Z",
       "updated_at": "2025-02-14T01:49:21Z",
       "browser_download_url": "https://github.com/oz/tz/releases/download/v0.8.0/tz_0.8.0_checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1497164,
       "digest": null,
-      "download_count": 189,
+      "download_count": 192,
       "created_at": "2025-02-14T01:49:19Z",
       "updated_at": "2025-02-14T01:49:19Z",
       "browser_download_url": "https://github.com/oz/tz/releases/download/v0.8.0/tz_0.8.0_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1413171,
       "digest": null,
-      "download_count": 206,
+      "download_count": 207,
       "created_at": "2025-02-14T01:49:17Z",
       "updated_at": "2025-02-14T01:49:18Z",
       "browser_download_url": "https://github.com/oz/tz/releases/download/v0.8.0/tz_0.8.0_darwin_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1427744,
       "digest": null,
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2025-02-14T01:49:18Z",
       "updated_at": "2025-02-14T01:49:18Z",
       "browser_download_url": "https://github.com/oz/tz/releases/download/v0.8.0/tz_0.8.0_freebsd_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1315426,
       "digest": null,
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2025-02-14T01:49:18Z",
       "updated_at": "2025-02-14T01:49:18Z",
       "browser_download_url": "https://github.com/oz/tz/releases/download/v0.8.0/tz_0.8.0_freebsd_arm64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 1396289,
       "digest": null,
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2025-02-14T01:49:21Z",
       "updated_at": "2025-02-14T01:49:21Z",
       "browser_download_url": "https://github.com/oz/tz/releases/download/v0.8.0/tz_0.8.0_linux_386.ipk"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 1543687,
       "digest": null,
-      "download_count": 27,
+      "download_count": 28,
       "created_at": "2025-02-14T01:49:20Z",
       "updated_at": "2025-02-14T01:49:20Z",
       "browser_download_url": "https://github.com/oz/tz/releases/download/v0.8.0/tz_0.8.0_linux_amd64.apk"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 1489970,
       "digest": null,
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2025-02-14T01:49:21Z",
       "updated_at": "2025-02-14T01:49:21Z",
       "browser_download_url": "https://github.com/oz/tz/releases/download/v0.8.0/tz_0.8.0_linux_amd64.ipk"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 1491707,
       "digest": null,
-      "download_count": 356,
+      "download_count": 357,
       "created_at": "2025-02-14T01:49:20Z",
       "updated_at": "2025-02-14T01:49:20Z",
       "browser_download_url": "https://github.com/oz/tz/releases/download/v0.8.0/tz_0.8.0_linux_amd64.pkg.tar.zst"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 1495405,
       "digest": null,
-      "download_count": 1302,
+      "download_count": 1318,
       "created_at": "2025-02-14T01:49:18Z",
       "updated_at": "2025-02-14T01:49:19Z",
       "browser_download_url": "https://github.com/oz/tz/releases/download/v0.8.0/tz_0.8.0_linux_amd64.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 1415500,
       "digest": null,
-      "download_count": 27,
+      "download_count": 28,
       "created_at": "2025-02-14T01:49:20Z",
       "updated_at": "2025-02-14T01:49:21Z",
       "browser_download_url": "https://github.com/oz/tz/releases/download/v0.8.0/tz_0.8.0_linux_arm64.apk"
